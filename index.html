@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lavish x Beauty Co | Lash & Lip Artistry — Fresno, CA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;900&family=Cormorant+Garamond:wght@300;400;500;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ============================================
+         STICKY NAV
+         ============================================ -->
+    <header class="site-nav" id="siteNav">
+        <div class="nav-inner">
+            <a href="#home" class="nav-wordmark">LAVISH</a>
+
+            <nav class="nav-links" aria-label="Primary">
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#gallery">Work</a>
+                <a href="#booking">Book</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <a href="#booking" class="nav-cta">Book Now</a>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+        <nav class="mobile-menu-links">
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#gallery">Work</a>
+            <a href="#booking">Book</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <a href="#booking" class="mobile-menu-cta">Book Now</a>
+        <p class="mobile-menu-caption">Fresno, California</p>
+    </div>
+
+    <!-- ============================================
+         HERO — full-bleed portrait
+         ============================================ -->
+    <section class="hero" id="home">
+        <div class="hero-media">
+            <img src="images/hero.jpg" alt="Lavish x Beauty Co artist with portfolio of lash and lip work" class="hero-bg">
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-copy">
+            <p class="hero-kicker">Lash &amp; Lip Artistry · Fresno</p>
+            <h1 class="wordmark">
+                <span class="wordmark-main">LAVISH</span>
+                <span class="wordmark-sub">x beauty co</span>
+            </h1>
+            <p class="tagline">Lavish experience, lavish beauty</p>
+            <div class="hero-actions">
+                <a href="#booking" class="cta-button">Book Now</a>
+                <a href="#services" class="cta-link">View Services</a>
+            </div>
+        </div>
+        <a href="#about" class="scroll-indicator" aria-label="Scroll to about">
+            <span></span>
+        </a>
+    </section>
+
+    <!-- ============================================
+         ABOUT — editorial text spread
+         ============================================ -->
+    <section class="section about" id="about">
+        <div class="container about-inner">
+            <p class="section-kicker">The Studio</p>
+            <h2 class="about-headline">A private studio for lashes and lips.</h2>
+            <div class="hairline"></div>
+            <div class="about-grid">
+                <p class="about-body">
+                    Lavish x Beauty Co is a curated space dedicated to lash and lip artistry—
+                    where every set is tailored, every appointment unhurried, and every
+                    detail intentional. Soft light, quiet focus, and results that feel
+                    like you, elevated.
+                </p>
+                <blockquote class="about-quote">
+                    <p>“Beauty that feels intentional—never rushed.”</p>
+                    <cite>Fresno, California</cite>
+                </blockquote>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SERVICES — magazine rate card
+         ============================================ -->
+    <section class="section services" id="services">
+        <div class="container">
+            <header class="section-header section-header--left section-header--mobile-left">
+                <p class="section-kicker">The Menu</p>
+                <h2 class="section-title">Services</h2>
+                <p class="section-subtitle">Curated lash and lip artistry designed to elevate your natural beauty</p>
+            </header>
+
+            <div class="service-tabs">
+                <button class="service-tab active" data-category="lashes">Lashes</button>
+                <button class="service-tab" data-category="lips">Lips</button>
+                <button class="service-tab" data-category="products">Products</button>
+            </div>
+
+            <div class="services-menu" id="servicesGrid">
+                <!-- Populated by JavaScript as rate-card rows -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         GALLERY — her Instagram work
+         ============================================ -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <header class="section-header section-header--mobile-left">
+                <p class="section-kicker">Portfolio</p>
+                <h2 class="section-title">Our Work</h2>
+                <p class="section-subtitle">A glimpse of real client results from the studio</p>
+            </header>
+
+            <div class="gallery-collage">
+                <figure class="gallery-item gallery-item--feature" data-caption="Volume Lashes" data-src="images/gallery-01.jpg">
+                    <img src="images/gallery-01.jpg" alt="Close-up of volume lash extensions" loading="lazy">
+                    <figcaption>Volume Lashes</figcaption>
+                </figure>
+                <figure class="gallery-item" data-caption="Mega Volume" data-src="images/gallery-02.jpg">
+                    <img src="images/gallery-02.jpg" alt="Mega volume lash set on blue eyes" loading="lazy">
+                    <figcaption>Mega Volume</figcaption>
+                </figure>
+                <figure class="gallery-item" data-caption="Lip Enhancement" data-src="images/gallery-03.jpg">
+                    <img src="images/gallery-03.jpg" alt="Lip enhancement results" loading="lazy">
+                    <figcaption>Lip Enhancement</figcaption>
+                </figure>
+            </div>
+
+            <p class="gallery-cta">
+                <a href="https://instagram.com/lavishxbeautyco" target="_blank" rel="noopener">See more on Instagram →</a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Gallery image">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+        <img src="" alt="" id="lightboxImg">
+        <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+
+    <!-- ============================================
+         POLICIES — numbered house rules
+         ============================================ -->
+    <section class="section policies" id="policies">
+        <div class="container">
+            <header class="section-header section-header--mobile-left">
+                <p class="section-kicker">House Rules</p>
+                <h2 class="section-title">Studio Policies</h2>
+                <p class="section-subtitle">Please review before your appointment</p>
+            </header>
+
+            <div class="policies-container">
+                <div class="policy-item">
+                    <button class="policy-header" type="button" onclick="togglePolicy(this)">
+                        <span class="policy-num">01</span>
+                        <span class="policy-title">Booking &amp; Deposits</span>
+                        <svg class="policy-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="policy-content">
+                        <p class="policy-text">
+                            A $25 non-refundable deposit is required to secure your appointment. Deposits go toward your service. Appointments are confirmed once the deposit is received.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="policy-item">
+                    <button class="policy-header" type="button" onclick="togglePolicy(this)">
+                        <span class="policy-num">02</span>
+                        <span class="policy-title">Rescheduling</span>
+                        <svg class="policy-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="policy-content">
+                        <p class="policy-text">
+                            Please give at least 24 hours notice to reschedule. Reschedules made with less than 24 hours notice will require a new deposit to book.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="policy-item">
+                    <button class="policy-header" type="button" onclick="togglePolicy(this)">
+                        <span class="policy-num">03</span>
+                        <span class="policy-title">Late Policy</span>
+                        <svg class="policy-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="policy-content">
+                        <p class="policy-text">
+                            Please arrive on time. If you are more than 10 minutes late, your appointment may be rescheduled. Late arrivals may result in a shorter service time to respect the next client.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="policy-item">
+                    <button class="policy-header" type="button" onclick="togglePolicy(this)">
+                        <span class="policy-num">04</span>
+                        <span class="policy-title">Cancellations &amp; No Shows</span>
+                        <svg class="policy-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="policy-content">
+                        <p class="policy-text">
+                            Cancellations with less than 24 hours notice will be charged 50% of the service price. No-shows will be charged 50% of the service price.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="policy-item">
+                    <button class="policy-header" type="button" onclick="togglePolicy(this)">
+                        <span class="policy-num">05</span>
+                        <span class="policy-title">Before Your Appointment</span>
+                        <svg class="policy-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="policy-content">
+                        <p class="policy-text">
+                            Please arrive on time and ready for your service. Let me know of any allergies or sensitivities prior to your appointment.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="policy-item">
+                    <button class="policy-header" type="button" onclick="togglePolicy(this)">
+                        <span class="policy-num">06</span>
+                        <span class="policy-title">General</span>
+                        <svg class="policy-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </button>
+                    <div class="policy-content">
+                        <p class="policy-text">
+                            Results may vary from person to person. By booking, you agree to all policies. All services are for enhancement purposes only.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         BOOKING — concierge card
+         ============================================ -->
+    <section class="section booking" id="booking">
+        <div class="container">
+            <header class="section-header section-header--mobile-left">
+                <p class="section-kicker">Reservations</p>
+                <h2 class="section-title">Book Your Experience</h2>
+                <p class="section-subtitle">Select your preferred date and time</p>
+            </header>
+
+            <div class="booking-widget">
+                <div class="booking-header">
+                    <h3>Request Appointment</h3>
+                    <p>Lavish x Beauty Co · Fresno, CA</p>
+                </div>
+
+                <div class="booking-body">
+                    <div class="booking-step">
+                        <div class="booking-step-label">Select Date</div>
+                        <div class="calendar-nav">
+                            <button class="calendar-nav-btn" onclick="changeMonth(-1)" aria-label="Previous month">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polyline points="15 18 9 12 15 6"/>
+                                </svg>
+                            </button>
+                            <span class="calendar-month" id="currentMonth">January 2025</span>
+                            <button class="calendar-nav-btn" onclick="changeMonth(1)" aria-label="Next month">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <polyline points="9 18 15 12 9 6"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="calendar-weekdays">
+                            <span class="weekday">Sun</span>
+                            <span class="weekday">Mon</span>
+                            <span class="weekday">Tue</span>
+                            <span class="weekday">Wed</span>
+                            <span class="weekday">Thu</span>
+                            <span class="weekday">Fri</span>
+                            <span class="weekday">Sat</span>
+                        </div>
+                        <div class="calendar-days" id="calendarDays"></div>
+                    </div>
+
+                    <div class="booking-step">
+                        <div class="booking-step-label">Available Times</div>
+                        <div class="time-slots" id="timeSlots">
+                            <button class="time-slot">9:00 AM</button>
+                            <button class="time-slot">10:00 AM</button>
+                            <button class="time-slot">11:00 AM</button>
+                            <button class="time-slot unavailable">12:00 PM</button>
+                            <button class="time-slot">1:00 PM</button>
+                            <button class="time-slot">2:00 PM</button>
+                            <button class="time-slot">3:00 PM</button>
+                            <button class="time-slot">4:00 PM</button>
+                            <button class="time-slot unavailable">5:00 PM</button>
+                        </div>
+                    </div>
+
+                    <button class="book-now-btn" onclick="handleBooking()">Request Appointment</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER — light cream + Instagram handle
+         ============================================ -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-ig">
+                <p class="section-kicker">Instagram</p>
+                <a href="https://instagram.com/lavishxbeautyco" target="_blank" rel="noopener" class="footer-ig-handle">@lavishxbeautyco</a>
+                <p class="footer-ig-note">Follow for daily work, availability, and offers</p>
+            </div>
+
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Location</h4>
+                    <div class="footer-info">
+                        <p>Lavish x Beauty Co</p>
+                        <p>Fresno, California</p>
+                        <p class="footer-hours">
+                            <strong>Hours</strong><br>
+                            Tue–Sat: 9AM – 6PM<br>
+                            Sun–Mon: Closed
+                        </p>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Connect</h4>
+                    <div class="footer-info">
+                        <p>Questions before you book? Reach out anytime.</p>
+                        <a href="https://instagram.com/lavishxbeautyco" target="_blank" rel="noopener" class="social-link">
+                            @lavishxbeautyco
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Send a Message</h4>
+                    <form class="contact-form" onsubmit="handleContactForm(event)">
+                        <input type="text" class="form-input" placeholder="Your Name" required>
+                        <input type="email" class="form-input" placeholder="Your Email" required>
+                        <textarea class="form-input" placeholder="Your Message" rows="4" required></textarea>
+                        <button type="submit" class="submit-btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-wordmark">LAVISH x beauty co</div>
+                <p class="copyright">© 2026 Lavish x Beauty Co. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
