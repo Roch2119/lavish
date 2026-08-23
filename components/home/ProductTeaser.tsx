@@ -46,7 +46,11 @@ export function ProductTeaser() {
             ) : null}
           </Link>
 
-          <ul className="m-0 grid list-none grid-cols-2 gap-4 p-0 md:col-span-5 md:grid-cols-1 md:gap-6">
+          <ul
+            className={`m-0 grid list-none gap-4 p-0 md:col-span-5 md:grid-cols-1 md:gap-6 ${
+              sidekicks.length > 1 ? "grid-cols-2" : "grid-cols-1"
+            }`}
+          >
             {sidekicks.map((product) => {
               const hasDetail = Boolean(product.image || product.description);
               const content = (

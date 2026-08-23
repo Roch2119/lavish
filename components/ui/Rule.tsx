@@ -1,5 +1,5 @@
-type RuleTone = "line" | "gold";
-type RuleWeight = "hairline" | "medium" | "heavy" | "bold";
+export type RuleTone = "line" | "gold";
+export type RuleWeight = "hairline" | "medium" | "heavy" | "bold";
 
 const weightClass: Record<RuleWeight, string> = {
   hairline: "border-t",

@@ -35,9 +35,6 @@ export function Policies() {
             );
           })}
         </div>
-        <p className="mt-8 text-caption text-ink-soft">
-          Studio policies awaiting confirmation.
-        </p>
       </div>
     </section>
   );

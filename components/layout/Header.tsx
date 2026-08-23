@@ -29,7 +29,7 @@ export function Header() {
             alt="Lavish x Beauty Co"
             width={823}
             height={248}
-            priority
+            preload
             className="h-9 w-auto md:h-10"
           />
         </Link>

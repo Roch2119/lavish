@@ -60,7 +60,7 @@ export default function RootLayout({
       data-scroll-behavior="smooth"
       className={`${bodoni.variable} ${jost.variable} h-full antialiased`}
     >
-      <body className="min-h-full max-w-full overflow-x-hidden bg-cream font-sans text-body text-ink">
+      <body className="min-h-full bg-cream font-sans text-body text-ink">
         <a href="#main" className="skip-link">
           Skip to content
         </a>

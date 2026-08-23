@@ -16,11 +16,6 @@ export default async function Home({
 
   return (
     <main id="main">
-      {params.booking === "sent" ? (
-        <p className="px-4 py-4 text-body text-ink md:px-8" role="status">
-          Request sent. I&apos;ll confirm on Instagram.
-        </p>
-      ) : null}
       <Hero />
       <TierLadder />
       <FillsTable />
