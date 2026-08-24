@@ -8,9 +8,10 @@ export function About() {
         <SectionHeader title="The person behind the magic" />
         <div className="grid grid-cols-1 items-start gap-8 md:grid-cols-12">
           <div className="flex flex-col gap-4 md:col-span-5">
-            <p className="bg-cream-deep p-4 text-caption text-ink-soft">
-              [Awaiting client copy — two or three sentences about Skye and her
-              lash work. Lashes only.]
+            <p className="text-body text-ink">
+              I’m the owner of Lavish X Beauty Co., turning my passion for
+              beauty into purpose. I’m building my dream with faith, hard work,
+              and God at the center of it all. 🤎✨
             </p>
           </div>
           <div className="md:col-span-7">

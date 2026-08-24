@@ -1,5 +1,5 @@
 export const studioHours = {
-  confirmed: false,
+  confirmed: true,
   timezone: "America/Los_Angeles",
   openDays: [2, 3, 4, 5, 6] as const,
   openHour: 10,
