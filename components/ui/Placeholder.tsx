@@ -1,12 +1,13 @@
 import Image from "next/image";
 
-type Aspect = "portrait" | "square" | "product" | "set";
+type Aspect = "portrait" | "square" | "product" | "set" | "wide";
 
 const aspectClass: Record<Aspect, string> = {
   portrait: "aspect-portrait",
   square: "aspect-square",
   product: "aspect-product",
   set: "aspect-set",
+  wide: "aspect-wide",
 };
 
 const aspectSize: Record<Aspect, { width: number; height: number }> = {
@@ -14,6 +15,7 @@ const aspectSize: Record<Aspect, { width: number; height: number }> = {
   square: { width: 800, height: 800 },
   product: { width: 800, height: 1000 },
   set: { width: 833, height: 1000 },
+  wide: { width: 1320, height: 1056 },
 };
 
 export function Placeholder({
@@ -42,6 +44,7 @@ export function Placeholder({
 }) {
   const border = bordered ? "border border-line" : "";
   const objectFit = fit === "contain" ? "object-contain" : "object-cover";
+  const unoptimized = Boolean(src?.endsWith(".avif"));
 
   if (src) {
     if (!positioned) {
@@ -57,6 +60,7 @@ export function Placeholder({
             height={dim.height}
             sizes={sizes}
             quality={90}
+            unoptimized={unoptimized}
             className={`h-full w-full ${objectFit}`}
             priority={priority}
           />
@@ -74,6 +78,7 @@ export function Placeholder({
           fill
           sizes={sizes}
           quality={90}
+          unoptimized={unoptimized}
           className={objectFit}
           priority={priority}
         />

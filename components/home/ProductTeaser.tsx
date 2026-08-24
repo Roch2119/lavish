@@ -27,7 +27,7 @@ export function ProductTeaser() {
           >
             <Placeholder
               label={`product — ${featured.name.toLowerCase()} — 4:5`}
-              aspect="product"
+              aspect={featured.imageAspect ?? "product"}
               src={featured.image}
               alt={featured.image ? featured.name : ""}
               sizes="(min-width: 768px) 640px, 100vw"
@@ -57,7 +57,7 @@ export function ProductTeaser() {
                 <>
                   <Placeholder
                     label={`product — ${product.name.toLowerCase()} — 4:5`}
-                    aspect="product"
+                    aspect={product.imageAspect ?? "product"}
                     src={product.image}
                     alt={product.image ? product.name : ""}
                     sizes="(min-width: 768px) 280px, 45vw"

@@ -23,6 +23,8 @@ export type Product = {
   size?: string;
   highlights?: readonly string[];
   image?: string;
+  /** Defaults to product (4:5). Use wide for landscape lineups. */
+  imageAspect?: "product" | "wide";
   gallery?: readonly ProductGalleryImage[];
   /** Label for selectable options — default "Shade" (e.g. "Duo"). */
   variantLabel?: string;
@@ -32,10 +34,72 @@ export type Product = {
 const BRONZER_MASTER = "/images/products/bronzer-duo/master.png";
 
 export const products: Product[] = [
-  { id: "lip-liner", name: "Lip liner", price: 7, audience: "retail" },
-  { id: "lip-butter-balm", name: "Lip butter balm", price: 15, audience: "retail" },
-  { id: "lip-oil", name: "Lip oil", price: 15, audience: "retail" },
-  { id: "blush", name: "Blush", price: 10, audience: "retail" },
+  {
+    id: "lip-liner",
+    name: "Lip liner",
+    price: 7,
+    audience: "retail",
+    image: "/images/products/lip-liner/lineup.avif",
+    imageAspect: "wide",
+    gallery: [
+      {
+        src: "/images/products/lip-liner/lineup.avif",
+        alt: "Lavish Beauty Co lip liner pencils in a row, showing the shade at each tip.",
+      },
+    ],
+  },
+  {
+    id: "lip-butter-balm",
+    name: "Lip butter balm",
+    price: 15,
+    audience: "retail",
+    variantLabel: "Shade",
+    image: "/images/products/lip-butter-balm/palm.avif",
+    gallery: [
+      {
+        src: "/images/products/lip-butter-balm/palm.avif",
+        alt: "Six Lavish Beauty Co lip butter balm shades held in hand.",
+      },
+    ],
+    shades: [
+      {
+        id: "silk-truffle",
+        code: "Silk Truffle",
+        swatch: "#b8846f",
+        image: "/images/products/lip-butter-balm/silk-truffle.avif",
+      },
+      {
+        id: "honey-veil",
+        code: "Honey Veil",
+        swatch: "#d4a574",
+        image: "/images/products/lip-butter-balm/honey-veil.avif",
+      },
+      {
+        id: "rose-whisper",
+        code: "Rose Whisper",
+        swatch: "#d9958f",
+        image: "/images/products/lip-butter-balm/rose-whisper.avif",
+      },
+      {
+        id: "mocha-melt",
+        code: "Mocha Melt",
+        swatch: "#9a6b62",
+        image: "/images/products/lip-butter-balm/mocha-melt.avif",
+      },
+      {
+        id: "berry-obsession",
+        code: "Berry Obsession",
+        swatch: "#b05f78",
+        image: "/images/products/lip-butter-balm/berry-obsession.avif",
+      },
+      {
+        id: "velvet-temptation",
+        code: "Velvet Temptation",
+        swatch: "#a85565",
+        image: "/images/products/lip-butter-balm/velvet-temptation.avif",
+      },
+    ],
+  },
   {
     id: "bronzer-duo",
     name: "Duo Bronzer Set",
@@ -159,7 +223,50 @@ export const products: Product[] = [
     ],
     image: "/images/products/lash-trays/tray.jpg",
   },
-  { id: "adhesive", name: "Adhesive", price: 45, audience: "professional" },
+  {
+    id: "snatched-rapid",
+    name: "Snatched Rapid Lash Adhesive",
+    price: 45,
+    audience: "professional",
+    headline: "Lightning fast. Built to last.",
+    description: "Stronger retention through every season.",
+    size: "5ml",
+    highlights: [
+      "0.1–0.3 second dry time",
+      "Best for summer — heat and humidity",
+      "Strong retention",
+      "Stable through weather changes",
+    ],
+    image: "/images/products/snatched-rapid/bottle.avif",
+    gallery: [
+      {
+        src: "/images/products/snatched-rapid/bottle.avif",
+        alt: "Snatched Rapid Lash Adhesive bottle with a gold diamond-textured cap.",
+      },
+    ],
+  },
+  {
+    id: "locked-in",
+    name: "Locked In Lash Adhesive",
+    price: 35,
+    audience: "professional",
+    headline: "Lock it in. Lash with confidence.",
+    description: "Consistent hold — not affected by temperature or humidity.",
+    size: "5ml",
+    highlights: [
+      "0.5 second dry time",
+      "Not affected by temperature or humidity",
+      "Fast drying",
+      "Low fume levels",
+    ],
+    image: "/images/products/locked-in/bottle.avif",
+    gallery: [
+      {
+        src: "/images/products/locked-in/bottle.avif",
+        alt: "Locked In Lash Adhesive bottle with a black diamond-textured cap.",
+      },
+    ],
+  },
 ];
 
 export const retailProducts = products.filter(

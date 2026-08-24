@@ -28,8 +28,12 @@ export function Policies() {
                   </span>
                   <span className="policy-toggle" aria-hidden="true" />
                 </summary>
-                <div id={panelId} className="policy-panel">
-                  <p className="text-body text-ink-soft">{policy.body}</p>
+                <div id={panelId} className="policy-panel flex flex-col gap-2">
+                  {policy.body.map((paragraph) => (
+                    <p key={paragraph} className="text-body text-ink-soft">
+                      {paragraph}
+                    </p>
+                  ))}
                 </div>
               </details>
             );

@@ -165,13 +165,18 @@ export function ProductDetail({
             <div className="order-2 md:order-1 md:col-span-7">
               <Placeholder
                 label={`product — ${product.name.toLowerCase()} — 4:5`}
-                aspect="product"
+                aspect={product.imageAspect ?? "product"}
                 src={heroSrc}
                 alt={heroSrc ? heroAlt : ""}
                 sizes="(min-width: 768px) 640px, 100vw"
                 fit={heroSrc ? "contain" : "cover"}
                 priority
-                className="aspect-square md:aspect-product"
+                bordered={product.imageAspect !== "wide"}
+                className={
+                  product.imageAspect === "wide"
+                    ? ""
+                    : "aspect-square md:aspect-product"
+                }
               />
             </div>
           </div>
@@ -181,7 +186,11 @@ export function ProductDetail({
               {gallery.map((image) => (
                 <div
                   key={image.src}
-                  className="relative aspect-product overflow-hidden border border-line bg-cream"
+                  className={`relative overflow-hidden bg-cream ${
+                    product.imageAspect === "wide"
+                      ? "aspect-wide"
+                      : "aspect-product border border-line"
+                  }`}
                 >
                   <Image
                     src={image.src}
@@ -189,6 +198,7 @@ export function ProductDetail({
                     fill
                     sizes="(min-width: 768px) 1152px, 100vw"
                     quality={90}
+                    unoptimized={image.src.endsWith(".avif")}
                     className="object-contain"
                   />
                 </div>

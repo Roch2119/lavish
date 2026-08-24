@@ -65,7 +65,7 @@ export function validateBooking(fields: BookingFields): Record<string, string> {
 
   const validWindow = timeWindows.some((window) => window.id === fields.timeWindow);
   if (!fields.timeWindow || !validWindow) {
-    errors.timeWindow = "Choose morning or afternoon.";
+    errors.timeWindow = "Choose a preferred time.";
   }
 
   if (!fields.name) {

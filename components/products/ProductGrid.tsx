@@ -32,11 +32,12 @@ function ProductList({ items }: { items: Product[] }) {
             <div className="w-full md:max-w-md">
               <Placeholder
                 label={`product — ${product.name.toLowerCase()} — 4:5`}
-                aspect="product"
+                aspect={product.imageAspect ?? "product"}
                 src={product.image}
                 alt={product.image ? product.name : ""}
                 sizes="(min-width: 768px) 420px, 60vw"
                 fit={product.image ? "contain" : "cover"}
+                bordered={product.imageAspect !== "wide"}
               />
             </div>
             <p className="font-display text-lead text-ink">{product.name}</p>

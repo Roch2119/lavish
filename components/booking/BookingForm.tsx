@@ -450,7 +450,7 @@ export function BookingForm({
 
         <div>
           <label htmlFor="timeWindow" className="field-label">
-            Preferred time of day
+            Preferred time
           </label>
           <select
             id="timeWindow"
@@ -460,7 +460,7 @@ export function BookingForm({
             aria-invalid={Boolean(errors.timeWindow)}
             aria-describedby={describedBy("timeWindow")}
           >
-            <option value="">Morning or afternoon</option>
+            <option value="">Choose a time</option>
             {timeWindows.map((window) => (
               <option key={window.id} value={window.id}>
                 {window.label}
